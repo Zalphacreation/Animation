@@ -1,0 +1,275 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.absolute img {
+    width: 110px;
+    height: 100px;
+}
+#absolute8 img {
+    width:200px;
+    height: 150px;
+}
+
+.house {
+    background-image: url(./Document/imgi_1_skye.jpg);
+    background-repeat: no-repeat;
+    height: 240px;
+}
+.house img {
+    width: 100%;
+}
+
+
+.grass {
+    background-color: rgb(88,247,88);
+    height: 10px;
+}
+.centerroad{
+    background-color: rgb(49,48,48);
+    height: 70px;
+}
+.road img {
+    width: 1280px;
+    height: 150px;
+}
+
+.absolute {
+    position: absolute;
+}
+#streetlight1 {
+    top: 350px;
+    left: 100px;
+}
+#oneway1 {
+    top: 350px;
+    left: 250px;
+}
+#streetlight2 {
+    top: 350px;
+    left: 400px;
+}
+#streetlight3 {
+    top: 350px;
+    left: 700px;
+}
+#streetlight4 {
+    top: 350px;
+    left: 900px;
+}
+#oneway2 {
+    top: 350px;
+    left: 1000px;
+}
+#streetlight5 {
+    top: 350px;
+    left: 1100px;
+}
+#bird1 {
+    top: 20px;
+    left: 350px;
+}
+#bird2 {
+    top: 20px;
+    left: 800px;
+}
+#aeroplane {
+    top: 20px;
+    right: 150px;
+}
+#aeroplane img{
+    width: 300px;
+    height: 100px;
+    animation: aeroplane 6s forwards infinite 0.7s;
+}
+@keyframes aeroplane{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(-1500px, 0px);
+    }
+}
+
+
+#helicopter {
+    top: 60px;
+    right: 100px;
+}
+#helicopter img{
+    width: 200px;
+    height: 150px;
+    animation: helicopter 7s linear infinite 0.7s;
+}
+@keyframes helicopter{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(-1500px, 0px);
+    }
+}
+
+
+#man {
+    top: 160px;
+    right: 250px;
+}
+#man img{
+    width: 100px;
+    height: 100px;
+    animation: man 14s linear infinite 0.7s;
+}
+@keyframes man{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(-1280px, 0px);
+    }
+}
+
+
+#woman {
+    top: 160px;
+
+}
+#woman img{
+    width: 100px;
+    height: 100px;
+    animation: woman 17s linear infinite 0.5s;
+}
+@keyframes woman{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1280px, 0px);
+    }
+}
+
+
+#powerbike {
+    top: 220px;
+
+}
+#powerbike img{
+    width: 120px;
+    height: 120px;
+    animation: powerbike 9s linear infinite 0.5s;
+}
+@keyframes powerbike{
+    from {
+        transform: translate(1280px, 0px);
+    }
+    to {
+        transform: translate(-1280px, 0px);
+    }
+}
+
+
+#taxi {
+    top: 240px;
+}
+#taxi img{
+    width: 150px;
+    height: 150px;
+    animation: taxi 10s linear infinite 0.5s;
+}
+@keyframes taxi{
+    from {
+        transform: translate(1280px, 0px);
+    }
+    to {
+        transform: translate(-1280px, 0px);
+    }
+}
+
+
+#dispatchtruck {
+    top: 280px;
+}
+#dispatchtruck img{
+    width: 150px;
+    height: 150px;
+    animation: dispatchtruck 8s linear infinite 0.5s;
+}
+@keyframes dispatchtruck{
+    from {
+        transform: translate(1280px, 0px);
+    }
+    to {
+        transform: translate(-1280px, 0px);
+    }
+}
+
+
+#sportcar {
+    top: 480px;
+}
+#sportcar img{
+    width: 100px;
+    height: 50px;
+    animation: sportcar 2s linear infinite 0.5s;
+}
+@keyframes sportcar{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1280px, 0px);
+    }
+}
+
+
+#car {
+    top: 520px;
+}
+#car img{
+    width: 120px;
+    height: 120px;
+    animation: car 5s linear infinite 0.5s;
+}
+@keyframes car{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1280px, 0px);
+    }
+}
+
+#truck {
+    top: 520px;
+}
+#truck img{
+    width: 140px;
+    height: 140px;
+    animation: truck 4s linear infinite 0.5s;
+}
+@keyframes truck{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1280px, 0px);
+    }
+}
+
+#bicycle {
+    top: 510px;
+}
+#bicycle img{
+    width: 120px;
+    height: 90px;
+    animation: bicycle 8s linear infinite 0.5s;
+}
+@keyframes bicycle{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1280px, 0px);
+    }
+}
